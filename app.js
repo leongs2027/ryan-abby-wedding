@@ -1326,7 +1326,7 @@
       });
       fetch(endpoint, {
         method: "POST",
-        mode: "cors",
+        mode: "no-cors",
         keepalive: true,
         body: payload,
       }).catch(() => {});
