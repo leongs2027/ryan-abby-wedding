@@ -28,7 +28,7 @@ window.WEDDING_CONFIG = {
     buttonText: "Enter Website",
     errorText:
       "We couldn't find that full name on our guest list. Please enter both your first and last name, try your partner's name, or reach out to leongs2027@gmail.com if you are unable to access the website.",
-    trackerEndpoint: "https://script.google.com/macros/s/https://script.google.com/macros/library/d/1xiUKGPjE8S65DjmaSd1MUU3Vj8PcuWOlc5a_J7RfqpZi7xa8NQBSI7Hb/2/exec",
+    trackerEndpoint: "https://script.google.com/macros/s/AKfycbyrb56f5vyg-PFy8JmuBS7ews7oirx4p-URHSlDhpFYB2ZDWBy8L9TbHCGSzA2ntMAseA/exec",
     extraAllowedFullNames: [],
     guestHashToRow: {
       "0002723d47e68a0486cb4409a393430b691d44a694f5a07d872352b3e0eafa68": 11,
